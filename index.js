@@ -63,7 +63,7 @@ app.delete('/api/persons/:id', (request, response)=>{
 
     if(person){
         response.json(person);
-        response.status(204).send();
+       // response.status(204).send();
     }else{
         response.status(404).send('Element not found');
     }
